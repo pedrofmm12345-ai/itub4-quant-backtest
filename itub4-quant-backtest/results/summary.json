@@ -1,0 +1,53 @@
+{
+  "ticker": "ITUB4.SA",
+  "train_period": {
+    "start_inclusive": "2021-01-01",
+    "end_exclusive": "2023-01-01"
+  },
+  "test_period": {
+    "start_inclusive": "2023-01-01",
+    "end_exclusive": "2025-01-01"
+  },
+  "selected_params_from_train_only": {
+    "bb_period": 30,
+    "bb_std": 2.0,
+    "trend_period": 100
+  },
+  "config": {
+    "initial_cash": 100000.0,
+    "commission": 0.002,
+    "slippage_bps": 5.0,
+    "risk_free_annual": 0.0
+  },
+  "test_strategy_metrics": {
+    "total_return": -0.005951915116163997,
+    "cagr": -0.002990618513943888,
+    "annual_volatility": 0.06442234681905958,
+    "sharpe": -0.014777984554464359,
+    "max_drawdown": -0.06583256248952041,
+    "calmar": -0.0454276485807453,
+    "final_equity": 99404.8084883836,
+    "trades_total": 4,
+    "trades_closed": 4,
+    "win_rate_closed": 0.5,
+    "average_closed_trade_return": -0.0013857896657770152,
+    "exposure": 0.11823647294589178,
+    "turnover_vs_initial_cash": 7.994418173913771
+  },
+  "test_buy_and_hold_metrics": {
+    "total_return": 0.40901671887423285,
+    "cagr": 0.18771917266020233,
+    "annual_volatility": 0.21037617366165803,
+    "sharpe": 0.9296693136005766,
+    "max_drawdown": -0.16477240178665442,
+    "calmar": 1.139263436259545,
+    "final_equity": 140901.6718874233
+  },
+  "methodology_notes": [
+    "Parâmetros selecionados somente no treino.",
+    "Sinal no fechamento; execução na abertura seguinte.",
+    "Comissão e slippage incluídos na estratégia e no benchmark.",
+    "Preços ajustados por proventos/desdobramentos via yfinance.",
+    "Posição aberta ao final é marcada a mercado, sem venda fictícia."
+  ]
+}
